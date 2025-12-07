@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "volcano": "Fagradalsfjall",
+        "year": 2021,
+        "location": "Geldingadalir valley",
+        "lava_flow": "Fagradalshraun flowing into Meradalir and Nátthagi valleys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-22.2725, 63.8883]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "volcano": "Fagradalsfjall",
+        "year": 2022,
+        "location": "Meradalir valley",
+        "lava_flow": "On top of previous year's lava flow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-22.2703, 63.8889]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "volcano": "Litli-Hrútur (Fagradalsfjall 3)",
+        "year": 2023,
+        "location": "North of Litli-Hrútur volcanic fell",
+        "lava_flow": "Considerable lava flow"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-22.2071, 63.9186]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "volcano": "Sundhnúkur",
+        "year": "2023-2024",
+        "location": "Sundhnúkur crater chain, Reykjanes Peninsula, near Grindavík",
+        "lava_flow": "Multiple eruptions with varying intensity and damage"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-22.3872, 63.8792]
+      }
+    }
+  ]
+}
